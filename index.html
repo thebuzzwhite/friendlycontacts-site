@@ -3,38 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Friend.ly: coming soon</title>
-<meta name="description" content="Friend.ly is a personal relationship manager for Mac, iPhone and iPad. It notices who you text and call and tells you who you're overdue to reach out to. Coming soon to the App Store.">
+<title>Friend.ly: keep up with the people who matter</title>
+<meta name="description" content="Friend.ly is a personal relationship manager for Mac, iPhone and iPad. It notices your texts and calls, tells you who you're overdue to reach out to, and keeps your messages on your Mac.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<style>
-  body { display: flex; flex-direction: column; min-height: 100vh; }
-  main { flex: 1; display: flex; align-items: center; }
-  .soon { text-align: center; padding: 48px 0; }
-  .soon img { width: 140px; height: 140px; }
-  .soon h1 { font-size: 52px; line-height: 1.1; margin: 24px 0 12px; letter-spacing: -0.02em; }
-  .soon .lede { font-size: 22px; color: var(--muted); max-width: 600px; margin: 0 auto 28px; }
-  .pill { display: inline-block; background: var(--sky); color: var(--blue-dark); font-weight: 600; padding: 10px 22px; border-radius: 999px; }
-  footer.site { margin-top: 0; text-align: center; }
-  @media (max-width: 600px) { .soon h1 { font-size: 40px; } .soon .lede { font-size: 19px; } }
-</style>
 </head>
 <body>
-<main>
-  <div class="wrap soon">
-    <img src="icon.svg" alt="Friend.ly app icon">
-    <h1>Friend.ly</h1>
-    <p class="lede">Keep up with your people.</p>
-    <p><span class="pill">Coming soon for Mac, iPhone and iPad</span></p>
-    <p class="small">Questions? <a href="mailto:support@friendlycontacts.com">support@friendlycontacts.com</a></p>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.svg" alt=""><span>Friend.ly</span></a>
+    <nav class="site">
+      <a href="./" aria-current="page">Home</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
   </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <img class="icon" src="icon.svg" alt="Friend.ly app icon">
+    <h1>Keep up with your people.</h1>
+    <p class="lede">Friend.ly notices who you text and call, tells you who you're overdue to reach out to, and even suggests what to say. Your messages never leave your Mac.</p>
+    <a class="button" href="#pricing">Coming soon to the App Store</a>
+    <p class="small">For Mac, iPhone and iPad. Free to try for 14 days.</p>
+  </div>
+
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>Why I built this</h2>
+      <p>I have more than 300 people in my contacts. Maybe 80 of them really matter to me. And I was letting way too many of them slip.</p>
+      <p>Not on purpose. Life just happens. You look up and it's been a year since you called someone you love.</p>
+      <p>I tried reminders. I tried spreadsheets. They all wanted me to log every text and every call by hand, and I'm not going to do that. Nobody is.</p>
+      <p>So I built Friend.ly. It reads your texts and calls on your Mac, so it already knows when you last talked to someone. You just tell it how often you want to be in touch, and it tells you who's due.</p>
+      <p>That's it. Less guilt. More friends.</p>
+      <p>Buzz</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What it does</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Today</h3>
+          <p>One list of who's due. Pick a schedule for each person (every two weeks, monthly, quarterly, whatever fits) or give a whole tag a schedule. Text or call them and they drop off the list on their own.</p>
+        </div>
+        <div class="card">
+          <h3>Texts and calls count automatically</h3>
+          <p>Friend.ly reads Messages and call history on your Mac. A text you send, a call you make or a call you answer resets the clock. Your group-text replies count too.</p>
+        </div>
+        <div class="card">
+          <h3>Something to bring up</h3>
+          <p>Apple Intelligence on your Mac reads your last conversation and suggests a text to send. It runs on your Mac, not in the cloud. You still hit Send.</p>
+        </div>
+        <div class="card">
+          <h3>Birthdays and anniversaries</h3>
+          <p>Everyone with a schedule is due on their birthday and anniversary too, so you never find out on Facebook a day late.</p>
+        </div>
+        <div class="card">
+          <h3>Coffee counts</h3>
+          <p>Saw someone in person? Log Lunch, Coffee, Drinks or your own types with one click, today or any day in the past.</p>
+        </div>
+        <div class="card">
+          <h3>Your report card</h3>
+          <p>Each person gets a grade for how well you kept to their schedule this year. Turn it off in Settings if you'd rather not know.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>Your messages stay on your Mac</h2>
+      <p>Friend.ly has no server. None. We can't see your contacts, your texts or your calls, because they never come to us.</p>
+      <p>Your Mac reads Messages and call history only from folders you pick. The message text stays on that Mac. What syncs between your devices (who you contacted and when, your notes, the AI's short summary) goes through your own iCloud account, where only you can read it.</p>
+      <p>No ads. No tracking. No analytics. Read the <a href="privacy.html">privacy policy</a>. It's short.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2>Pay once. That's it.</h2>
+      <p>No subscription. Friend.ly is free to download, and you can try everything free for 14 days on your Mac.</p>
+      <div class="price">
+        <div class="card">
+          <div class="big">Free</div>
+          <p>Add people, set schedules, see who's due, track birthdays, take notes and log contacts by hand. On every device, forever.</p>
+        </div>
+        <div class="card">
+          <div class="big">$49.99, once</div>
+          <p>The Lifetime Unlock turns on automatic reading of texts and calls, plus summaries and suggestions. One purchase covers every Mac, iPhone and iPad on your Apple Account.</p>
+        </div>
+      </div>
+      <p class="small">If you don't buy after the trial, nothing is deleted. Friend.ly just stops reading new texts and calls.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>What you need</h2>
+      <p>A Mac with macOS 26 or later. This is where Friend.ly reads your texts and calls, because iPhone apps aren't allowed to. Turn on Messages in iCloud so texts from your iPhone reach your Mac.</p>
+      <p>For summaries and suggested texts, an Apple silicon Mac with Apple Intelligence turned on.</p>
+      <p>The iPhone and iPad apps (iOS 26 or later) are optional and free with your purchase. They show everything your Mac knows and let you text, call and log right from your phone.</p>
+    </div>
+  </section>
 </main>
+
 <footer class="site">
   <div class="wrap">
+    <a href="faq.html">FAQ</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Use</a>
-    <p>&copy; 2026 Friend.ly</p>
+    <p>&copy; 2026 Friend.ly. Apple, Mac, iPhone, iPad, iCloud and Apple Intelligence are trademarks of Apple Inc.</p>
   </div>
 </footer>
 </body>
